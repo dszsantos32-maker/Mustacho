@@ -13,12 +13,3 @@ Aplicación móvil minimalista y directa desarrollada en **Kotlin puro** para el
 * **Edición y borrado intuitivo:** Opción de mantener pulsado un registro para editarlo o eliminarlo.
 * **Registro rápido:** Botón flotante (`+`) para añadir nuevas mediciones en segundos.
 
-## Capturas de pantalla
-
-> Agrega aquí la captura de la pantalla principal de **Mustacho** mostrando el resumen estadístico y el historial mensual.
-
-## Instalación y uso
-
-1. Clona este repositorio:
-   ```bash
-   git clone [https://github.com/usuario/mustacho.git](https://github.com/usuario/mustacho.git)
